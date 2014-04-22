@@ -1,4 +1,4 @@
-# Welcome to the 2014.jsunconf.eu wiki!
+# Welcome to the JS Unconf 2014 wiki!
 
 Please insert the links to your talks / your talks here!
 
