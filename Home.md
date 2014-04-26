@@ -6,5 +6,6 @@ Please insert the links to your talks / your talks here!
 
 * [80s Game Programming](http://djcordhose.github.io/games/slides/jsunconf.html)
 * [Introduction to React](http://djcordhose.github.io/react-intro)
+* [the secrets of the git ninjas](http://slides.com/cburgdorf/the-secrets-of-the-git-ninjas/)
 
 ## [Talks Sunday 27th of April 2014](https://github.com/jsunconf/2014.jsunconf.eu/wiki/Talks-Sunday-2014-04-27)
