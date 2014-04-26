@@ -9,6 +9,7 @@ Please insert the links to your talks / your talks here!
 * [the secrets of the git ninjas](http://slides.com/cburgdorf/the-secrets-of-the-git-ninjas/)
 * [Running Node.js apps in production](http://fhemberger.github.io/talks/nodejs-in-production/) ([Resources and links](https://github.com/fhemberger/talks/blob/master/nodejs-in-production/README.md))
 * [Your first steps with Clojurescript and Om](https://gist.github.com/jellea/11321245)
+* [Intro to WebRTC](https://palavatv.github.io/talk-jsunconf-webrtc/)
 * [Angular Performance Tuning for large Apps](https://speakerdeck.com/damienklinnert/angular-performance-tuning)
 
 ## [Talks Sunday 27th of April 2014](https://github.com/jsunconf/2014.jsunconf.eu/wiki/Talks-Sunday-2014-04-27)
