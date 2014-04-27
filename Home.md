@@ -20,3 +20,4 @@ Please insert the links to your talks / your talks here!
 * [AngularJS and i18n](http://pascalprecht.github.io/slides/angularjs-and-i18n/#/)
 * [Digital self defense - Mitigate Clickjacking and XSS attacks with HTTP Headers](http://fhemberger.github.io/talks/web-security/) (Slides are in German, sorry!)
 * Animated UI Changes: [Sidebar Fly Animation](http://felixniklas.de/talks/en/animated-ui-transitions/move.html) and [Reorder Animation](http://felixniklas.de/talks/en/animated-ui-transitions/reorder.html)
+* [Hypermedia APIs](http://basti1302.github.io/talks/2014_jsunconf/hypermedia-apis.pdf)
