@@ -14,3 +14,4 @@ Please insert the links to your talks / your talks here!
 * [Hoodie + AngularJS = <3](https://docs.google.com/presentation/d/1YFoEIXy7GRs2cojPFpwYftgXFvexWunSn8hE8S98vug/pub?start=false&loop=false&delayms=3000)
 
 ## [Talks Sunday 27th of April 2014](https://github.com/jsunconf/2014.jsunconf.eu/wiki/Talks-Sunday-2014-04-27)
+* [HTML enhanced for web apps - Introduction to AngularJS with Yeoman](http://djcordhose.github.io/angular-introduction/slides/angular.html)
