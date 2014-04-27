@@ -12,6 +12,7 @@ Please insert the links to your talks / your talks here!
 * [Intro to WebRTC](https://palavatv.github.io/talk-jsunconf-webrtc/)
 * [Angular Performance Tuning for large Apps](https://speakerdeck.com/damienklinnert/angular-performance-tuning)
 * [Hoodie + AngularJS = <3](https://docs.google.com/presentation/d/1YFoEIXy7GRs2cojPFpwYftgXFvexWunSn8hE8S98vug/pub?start=false&loop=false&delayms=3000)
+* [Math Fun: Procedural Music with JavaScript](https://github.com/homecoded/js-synth)
 
 ## [Talks Sunday 27th of April 2014](https://github.com/jsunconf/2014.jsunconf.eu/wiki/Talks-Sunday-2014-04-27)
 * [HTML enhanced for web apps - Introduction to AngularJS with Yeoman](http://djcordhose.github.io/angular-introduction/slides/angular.html)
