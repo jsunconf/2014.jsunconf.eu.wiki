@@ -17,3 +17,4 @@ Please insert the links to your talks / your talks here!
 ## [Talks Sunday 27th of April 2014](https://github.com/jsunconf/2014.jsunconf.eu/wiki/Talks-Sunday-2014-04-27)
 * [HTML enhanced for web apps - Introduction to AngularJS with Yeoman](http://djcordhose.github.io/angular-introduction/slides/angular.html)
 * [Desktop Applications with Javascript and node-webkit](http://slides.com/futjikato/create-desktop-applications-with-javascript-and-node-webkit)
+* [AngularJS and i18n](http://pascalprecht.github.io/slides/angularjs-and-i18n/#/)
