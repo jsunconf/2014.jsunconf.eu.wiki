@@ -26,3 +26,4 @@ Please insert the links to your talks / your talks here!
 * [Hypermedia APIs](http://basti1302.github.io/talks/2014_jsunconf/hypermedia-apis.pdf)
 * [Testing CSS support with JavaScript](http://molily.github.io/css-support/)
 * [Beyond the To-Do List](https://speakerdeck.com/janvt/beyond-the-to-do-list-1)
+* [Grunt vs Gulp](http://aboritskiy.github.io/presentations/grunt_vs_gulp.html)
