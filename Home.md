@@ -22,3 +22,4 @@ Please insert the links to your talks / your talks here!
 * [Digital self defense - Mitigate Clickjacking and XSS attacks with HTTP Headers](http://fhemberger.github.io/talks/web-security/) (Slides are in German, sorry!)
 * Animated UI Changes: [Sidebar Fly Animation](http://talks.felixniklas.de/en/animated-ui-transitions/move.html) and [Reorder Animation](http://talks.felixniklas.de/en/animated-ui-transitions/reorder.html)
 * [Hypermedia APIs](http://basti1302.github.io/talks/2014_jsunconf/hypermedia-apis.pdf)
+* [Testing CSS support with JavaScript](http://molily.github.io/css-support/)
