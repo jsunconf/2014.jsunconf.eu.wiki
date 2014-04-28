@@ -23,3 +23,4 @@ Please insert the links to your talks / your talks here!
 * Animated UI Changes: [Sidebar Fly Animation](http://talks.felixniklas.de/en/animated-ui-transitions/move.html) and [Reorder Animation](http://talks.felixniklas.de/en/animated-ui-transitions/reorder.html)
 * [Hypermedia APIs](http://basti1302.github.io/talks/2014_jsunconf/hypermedia-apis.pdf)
 * [Testing CSS support with JavaScript](http://molily.github.io/css-support/)
+* [Beyond the To-Do List](https://speakerdeck.com/janvt/beyond-the-to-do-list-1)
