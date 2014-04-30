@@ -21,7 +21,7 @@ Please insert the links to your talks / your talks here!
 * [HTML enhanced for web apps - Introduction to AngularJS with Yeoman](http://djcordhose.github.io/angular-introduction/slides/angular.html)
 * [Desktop Applications with Javascript and node-webkit](http://slides.com/futjikato/create-desktop-applications-with-javascript-and-node-webkit)
 * [AngularJS and i18n](http://pascalprecht.github.io/slides/angularjs-and-i18n/#/)
-* [Digital self defense - Mitigate Clickjacking and XSS attacks with HTTP Headers](http://fhemberger.github.io/talks/web-security/) (Slides are in German, sorry!)
+* [Digital self defense - Mitigate Clickjacking and XSS attacks with HTTP Headers](http://fhemberger.github.io/talks/web-security/en.html)
 * Animated UI Changes: [Sidebar Fly Animation](http://talks.felixniklas.de/en/animated-ui-transitions/move.html) and [Reorder Animation](http://talks.felixniklas.de/en/animated-ui-transitions/reorder.html)
 * [Hypermedia APIs](http://basti1302.github.io/talks/2014_jsunconf/hypermedia-apis.pdf)
 * [Testing CSS support with JavaScript](http://molily.github.io/css-support/)
