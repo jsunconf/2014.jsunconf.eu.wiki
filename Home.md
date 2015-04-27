@@ -16,7 +16,6 @@ Please insert the links to your talks / your talks here!
 * [Decentralise ALL THE THINGS!!!](https://speakerdeck.com/halfbyte/decentralise-all-the-things)
 * [IT TAKES A VILLAGE TO MAKE A PROGRAMMER](https://speakerdeck.com/sheley/it-takes-a-village-to-make-a-programmer)
 * [Stop storing your users' data! An introduction to unhosted web apps and remoteStorage](http://slides.kip.pe/remotestorage-intro/)
-* [DIY UX for Dev Teams](http://slidr.io/filtercake/diy-ux-for-dev-teams)
 
 ## [Talks Sunday 27th of April 2014](https://github.com/jsunconf/2014.jsunconf.eu/wiki/Talks-Sunday-2014-04-27)
 * [HTML enhanced for web apps - Introduction to AngularJS with Yeoman](http://djcordhose.github.io/angular-introduction/slides/angular.html)
